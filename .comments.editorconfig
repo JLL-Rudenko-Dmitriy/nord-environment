@@ -1,0 +1,33 @@
+# top-most EditorConfig file
+root = true
+
+## BEGIN Indentation
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+
+## BEGIN Tralling Whitespace
+[*]
+trim_trailing_whitespace = true
+## END Tralling Witespace
+
+###########################################################
+# Supported By A Limited Number of Editors                #
+# Supported By: Emacs, Vim, Neovim, Atom,                 #
+#               ReSharper and Rider, AppCode,             #
+#               IntelliJ IDEA, PhpStorm, PyCharm,         #
+#               RubyMine, and WebStorm, Kakoune, Prettier #
+###########################################################
+
+[*]
+max_line_length = 100 
+# Optimal value for yey between (45, 75) characters per line
+
+
+[Makefile]
+indent_style = tab
+## END Indentation
